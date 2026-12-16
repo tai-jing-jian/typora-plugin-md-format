@@ -1,0 +1,20 @@
+{
+    "title": "Markdown-Dateien formatieren",
+    "formatTool": "Formatierungstool",
+    "noticeTimeOut": "Benachrichtigungs-Timeout (ms)",
+    "config": "Konfiguration",
+    "enableNode": "Knoten aktivieren",
+    "ignoreWords": "Bestimmte Wörter/Begriffe bei der Optimierung ignorieren",
+    "ignorePatterns": "Bestimmte Muster (Reguläre Ausdrücke) bei der Optimierung ignorieren",
+    "textRules": "Bestimmte Textabschnitte bei der Optimierung ignorieren",
+    "preserveFrontmatter": "YAML-Frontmatter am Dokumentanfang beibehalten (d. h. Metadatenblöcke, die von '---' umschlossen sind)",
+    "promoteHeadings": "Überschriftenebenen im Dokument so anpassen, dass sie bei H1 beginnen",
+    "emDash": "Umgang mit Geviertstrichen (—): 'normalize' wandelt Geviertstrich-Paare in ASCII-Doppelbindestriche ('--') mit umgebenden Leerzeichen um; 'keep' belässt die Geviertstriche unverändert",
+    "printWidth": "printWidth: Die ungefähre Zeilenlänge; Prettier bricht Inhalte, die dieses Limit überschreiten, um (keine strikte Obergrenze)",
+    "proseWrap": "proseWrap: Strategie für den Zeilenumbruch: 'always' erzwingt einen Umbruch an Wortgrenzen, falls ein Absatz die 'printWidth' überschreitet; 'never' verhindert Umbrüche und belässt den gesamten Absatz in einer einzigen Zeile (unabhängig von der Länge); 'preserve' behält die ursprüngliche Formatierung bei",
+    "tabWidth": "tabWidth: Die Anzahl der Leerzeichen, die einer Einrückungsebene entsprechen. Wenn 'useTabs' auf 'true' gesetzt ist, bestimmt dieser Wert die visuelle Breite eines Tabulatorzeichens",
+    "useTabs": "useTabs: Tabulatorzeichen für die Einrückung anstelle von Leerzeichen verwenden: 'false' verwendet Leerzeichen (deren Anzahl durch 'tabWidth' festgelegt wird); 'true' verwendet Tabulatoren (wobei 'tabWidth' in diesem Fall ignoriert wird)",
+    "zhfmtWhitelist": "Whitelist für die Tokenisierung: Jeder Eintrag muss aus genau zwei Zeichen bestehen; dies signalisiert, dass zwischen diesen Zeichen kein Leerzeichen eingefügt werden darf (z. B. bleibt 'B站' als 'B站' erhalten, ohne dass ein Leerzeichen hinzugefügt wird)",
+    "commandMessage": "Gemischter chinesisch-englischer Text wird optimiert, bitte warten...",
+    "commandFinish": "Optimierung abgeschlossen"
+}

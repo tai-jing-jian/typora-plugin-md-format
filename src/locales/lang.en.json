@@ -1,0 +1,20 @@
+{
+    "title": "Format Markdown files",
+    "formatTool": "Formatting Tool",
+    "noticeTimeOut": "Notification Timeout (ms)",
+    "config": "Configuration",
+    "enableNode": "Enable Node",
+    "ignoreWords": "Ignore specific words/terms during optimization",
+    "ignorePatterns": "Ignore specific patterns (regex) during optimization",
+    "textRules": "Ignore specific text segments during optimization",
+    "preserveFrontmatter": "Preserve YAML frontmatter at the beginning of the document (i.e., metadata blocks enclosed by '---')",
+    "promoteHeadings": "Promote heading levels in the document to start from H1",
+    "emDash": "Paired em dash handling: \"normalize\" rewrites \"——\" to spaced ASCII \" -- \"; \"keep\" leaves \"——\" untouched.",
+    "printWidth": "printWidth: The approximate line length; Prettier will wrap content exceeding this limit (not a strict 'hard limit')",
+    "proseWrap": "proseWrap: Line-wrapping strategy: 'always' forces wrapping at word boundaries if a paragraph exceeds 'printWidth'; 'never' prevents wrapping, keeping the entire paragraph on a single line (regardless of length); 'preserve' maintains the original formatting",
+    "tabWidth": "tabWidth: The number of spaces equivalent to one indentation level. If 'useTabs' is set to 'true', this value determines the visual width of a tab character",
+    "useTabs": "useTabs: Use tab characters for indentation instead of spaces: 'false' uses spaces (the number of which is determined by 'tabWidth'); 'true' uses tabs (in which case 'tabWidth' is ignored)",
+    "zhfmtWhitelist": "Tokenization whitelist: each entry must consist of exactly two characters, indicating that no space should be inserted between them (e.g., 'B站' remains 'B站' without an added space)",
+    "commandMessage": "Optimizing mixed Chinese-English text, please wait...",
+    "commandFinish": "Optimization complete"
+}

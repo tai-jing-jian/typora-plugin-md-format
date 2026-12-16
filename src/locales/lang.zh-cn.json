@@ -1,0 +1,20 @@
+{
+    "title": "格式化 Markdown 文件",
+    "formatTool": "格式化工具",
+    "noticeTimeOut": "通知超时时间（ms）",
+    "config": "配置项",
+    "enableNode": "开启节点",
+    "ignoreWords": "忽略特定字词的优化",
+    "ignorePatterns": "忽略特定正则的优化",
+    "textRules": "忽略特定文本的优化",
+    "preserveFrontmatter": "保留文档开头的 YAML frontmatter（即 --- 包裹的元数据块）",
+    "promoteHeadings": "将文档中的标题层级“提升”到从 H1 开始",
+    "emDash": "破折号处理方式：normalize：将成对的`——`规范化为带空格的 ASCII 双连字符`--`；keep：保持`——`不变",
+    "printWidth": "printWidth：每行的大致长度，Prettier 会据此对超长内容进行换行（不是一个严格的“硬上限”）",
+    "proseWrap": "proseWrap：换行策略：always：只要段落超过 printWidth，就强制在单词边界处换行；never：不换行，整段保持为一行（即使很长）；preserve：保持原样",
+    "tabWidth": "tabWidth：一个缩进层级等于多少个空格。如果 useTabs 为 true，这个值决定了 tab 在视觉上等效于多少个空格宽度",
+    "useTabs": "useTabs：缩进使用制表符（Tab）而不是空格：false：使用空格进行缩进，空格数量由 tabWidth 决定；true：使用制表符进行缩进，tabWidth 不再生效",
+    "zhfmtWhitelist": "分词白名单，每条恰好两个字符，表示这两个字符之间不插入空格（如 \"B站\" 保持 \"B站\" 不加空格）",
+    "commandMessage": "混排优化中，请稍等...",
+    "commandFinish": "混排优化完成"
+}
