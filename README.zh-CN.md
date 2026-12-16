@@ -1,7 +1,16 @@
-# Typora 示例插件
+# Typora Plugin Md Format
 
-这是一个基于 [typora-community-plugin](https://github.com/typora-community-plugin/typora-community-plugin) 的 [Typora](https://typoraio.cn) 插件。
+一款用于在 Typora 中格式化 Markdown 文件的插件。
 
+可选工具：
+
+- https://github.com/vincentbel/remark-pangu
+- https://github.com/harttle/md-padding
+- https://github.com/huacnlee/autocorrect
+- https://github.com/zhlint-project/zhlint
+- https://github.com/jacobbubu/md-zh-format
+- https://github.com/lint-md/prettier-plugin
+- https://github.com/lxl66566/zhfmt
 
 ## 开发文档
 

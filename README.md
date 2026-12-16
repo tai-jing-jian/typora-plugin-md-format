@@ -1,7 +1,16 @@
-# Typora Plugin Example
+# Typora Plugin Md Format
 
-This is a plugin based on [typora-community-plugin](https://github.com/typora-community-plugin/typora-community-plugin) for [Typora](https://typora.io).
+A plugin for formatting Markdown files in Typora.
 
+Optional tools:
+
+- https://github.com/vincentbel/remark-pangu
+- https://github.com/harttle/md-padding
+- https://github.com/huacnlee/autocorrect
+- https://github.com/zhlint-project/zhlint
+- https://github.com/jacobbubu/md-zh-format
+- https://github.com/lint-md/prettier-plugin
+- https://github.com/lxl66566/zhfmt
 
 ## Development Documentation
 
